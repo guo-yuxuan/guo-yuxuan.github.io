@@ -2,7 +2,7 @@
 title:          "Fideli3D: A Multi-Agent Framework for Faithful and Geometrically Consistent 3D Data Storytelling."
 date:           2026-11-24 00:01:00 +0800
 selected:       true
-pub:            "Under Review"
+pub:            "Under Revision"
 # pub_pre:        "Submitted to "
 # pub_post:       'Under review.'
 #pub_last:       ' <span class="badge badge-pill badge-publication badge-success">Poster</br></span>'
