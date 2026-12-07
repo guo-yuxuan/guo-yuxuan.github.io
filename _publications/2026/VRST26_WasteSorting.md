@@ -8,7 +8,7 @@ pub_pre:       ' <span class="badge badge-pill badge-publication badge-success">
 #pub_post:       'Under review.'
 #pub_last:       ' <span class="badge badge-pill badge-publication badge-success">Poster</br></span>'
 pub_date:       "2026"
-# cover:        /assets/images/projects/VRST26_WasteSorting/fig1.jpg
+cover:        /assets/images/projects/VRST26_WasteSorting/fig1.jpg
 authors:
   - Yimin Zhou
   - Minxia Wang
